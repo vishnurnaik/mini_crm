@@ -1,0 +1,45 @@
+.form-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.form-title {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.form-title h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.form-title p {
+  margin: 6px 0 0;
+  color: #7f8aa0;
+  font-size: 13px;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 5px;
+}
+
+.btn.secondary {
+  background: #1b2331;
+  color: #aeb7c8;
+}
+
+@media (max-width: 650px) {
+  .two-column {
+    grid-template-columns: 1fr;
+  }
+}
